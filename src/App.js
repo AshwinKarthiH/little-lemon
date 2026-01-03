@@ -4,10 +4,10 @@ import './index.css';
 import Navigation from './components/Navigation';
 import Footer from './components/Footer';
 
-
-// Pages
-import HomePage from './pages/HomePage';
+// Import pages
+import HomePage from './pages/Homepage';
 import AboutPage from './pages/AboutPage';
+
 import MenuPage from './pages/MenuPage';
 import BookingPage from './pages/BookingPage';
 
